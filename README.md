@@ -14,7 +14,7 @@
 
 Hi, I'm Hassan, a software engineer and researcher from Lahore, Pakistan. I build AI agents and the systems behind them, and I'm working towards research in machine learning, multi-agent systems and AI safety.
 
-I'm looking for **funded PhD positions for Fall 2027 and Fall 2028**, and I'm open to research collaborations. I'm also building **[Threadly](https://threadly-latest.vercel.app/)** and teaching Python as a Section Leader for **Stanford's Code in Place**.
+I'm looking for **funded PhD positions for Fall 2027 and Fall 2028**, and I'm open to research collaborations. I've founded **[Threadly](https://threadlyai.co/)** and provide training sessions to multiple students, also got selected as a Section Leader for **Stanford's Code in Place 2025** as well.
 
 <p align="center">
   <img src="./assets/times-square.png" width="88%" alt="Hassan Mehmood on a Times Square billboard: Software Engineer, Hack Winner, Mentor on Global Scale, Startups Builder">
