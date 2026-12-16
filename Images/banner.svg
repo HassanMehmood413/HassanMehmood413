@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 300" width="1280" height="300" role="img" aria-label="Hassan Mehmood. Software engineer and researcher in machine learning and agentic AI. Seeking funded PhD positions for Fall 2027 and Fall 2028.">
+  <style>
+    .serif{font-family:Charter,'Iowan Old Style','Palatino Linotype',Palatino,Georgia,serif}
+    .sans{font-family:'Segoe UI',Inter,-apple-system,Helvetica,Arial,sans-serif}
+  </style>
+  <rect x="0.5" y="0.5" width="1279" height="299" rx="24" fill="#FFFFFF" stroke="#E7E5E4"/>
+
+  <text x="72" y="128" class="serif" font-size="64" fill="#1C1917">Hassan Mehmood</text>
+  <text x="74" y="172" class="sans" font-size="22" fill="#57534E">Software Engineer &amp; Researcher · Machine Learning and Agentic AI</text>
+
+  <g class="sans" font-size="16" fill="#78716C" text-anchor="end">
+    <text x="1208" y="96">Founder of Threadly</text>
+    <text x="1208" y="126">Section Leader, Stanford Code in Place</text>
+    <text x="1208" y="156">8x hackathon winner · 56+ hackathons</text>
+  </g>
+
+  <line x1="74" y1="204" x2="1208" y2="204" stroke="#E7E5E4"/>
+
+  <g class="sans" font-size="17" fill="#44403C">
+    <circle cx="80" cy="240" r="5" fill="#15803D"/>
+    <text x="96" y="246"><tspan font-weight="600" fill="#1C1917">Seeking funded PhD positions</tspan> · Fall 2027 and Fall 2028</text>
+    <text x="1208" y="246" text-anchor="end" fill="#78716C">Open to research collaborations</text>
+  </g>
+</svg>

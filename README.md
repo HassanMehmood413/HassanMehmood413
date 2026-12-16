@@ -1,366 +1,166 @@
-[![committers.top badge](https://user-badge.committers.top/pakistan/HassanMehmood413.svg)](https://user-badge.committers.top/pakistan/HassanMehmood413)
 <p align="center">
-  <img src="./Images/banner.png" alt="Hassan Mehmood — AI & Backend Engineer" width="100%">
+  <img src="./assets/banner.svg" width="100%" alt="Hassan Mehmood. Software engineer and researcher in machine learning and agentic AI. Seeking funded PhD positions for Fall 2027 and Fall 2028. Open to research collaborations.">
 </p>
 
+<p align="center">
+  <a href="https://scholar.google.com/citations?user=WY2TfwoAAAAJ&hl=en"><img src="https://img.shields.io/badge/Google%20Scholar-4285F4?style=flat&logo=googlescholar&logoColor=white" alt="Google Scholar"></a>
+  <a href="https://orcid.org/0009-0005-9989-7077"><img src="https://img.shields.io/badge/ORCID-A6CE39?style=flat&logo=orcid&logoColor=white" alt="ORCID"></a>
+  <a href="https://www.kaggle.com/hassanmehmood413"><img src="https://img.shields.io/badge/Kaggle-20BEFF?style=flat&logo=kaggle&logoColor=white" alt="Kaggle"></a>
+  <a href="https://www.hassan-mehmood.com"><img src="https://img.shields.io/badge/Portfolio-292524?style=flat&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/hassan-mehmood-01a3a9247/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:ihassan463m@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://leetcode.com/u/Hassan_Leigons/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=flat&logo=leetcode&logoColor=black" alt="LeetCode"></a>
+</p>
 
-# Software Engineer & Tech Trainer [![Hits](https://hits.sh/github.com/HassanMehmood413.svg?label=PROFILE%20VIEWS&extraCount=101000&color=e51c1c)](https://hits.sh/github.com/HassanMehmood413/) 
+Hi, I'm Hassan, a software engineer and researcher from Lahore, Pakistan. I build AI agents and the systems behind them, and I'm working towards research in machine learning, multi-agent systems and AI safety.
 
+I'm looking for **funded PhD positions for Fall 2027 and Fall 2028**, and I'm open to research collaborations. I'm also building **[Threadly](https://threadly-latest.vercel.app/)** and teaching Python as a Section Leader for **Stanford's Code in Place**.
 
-> *Empowering minds through code & curiosity* 🖥️✨.  
-> Building generative-AI & multi-agent apps, crafting full-stack solutions and mentoring the next wave of engineers.
+<p align="center">
+  <img src="./assets/times-square.webp" width="88%" alt="Hassan Mehmood on a Times Square billboard: Software Engineer, Hack Winner, Mentor on Global Scale, Startups Builder">
+</p>
+<p align="center"><sub>Featured on a Times Square billboard in New York.</sub></p>
 
----
+## What I do
 
+### Work experience
 
-<!-- ──────────────────────────────────────────────────────────── -->
-<!--               🌟 PROFESSIONAL HIGHLIGHTS (70 %)             -->
-<!-- ──────────────────────────────────────────────────────────── -->
+**Founder, [Threadly](https://threadly-latest.vercel.app/)** · Remote · Current
+- Building a workspace that tracks time and plans a team's week automatically, giving people back hours of manual updates.
 
+**Software Engineer, DesignPlayy** · United Kingdom (remote) · Full-time · May 2025 – present
+- Shipped RAG apps and tool-using LLM agents on FastAPI/Flask, so users get answers straight from their documents instead of searching by hand.
 
+**AI Software Engineer, DevSphere Limited** · Remote · Part-time · Jun – Sep 2025
+- Built browser extensions and agentic workflows that automated repetitive work for clients and early-stage startups.
 
-- **[Stanford Code In Place 25'](https://www.linkedin.com/posts/hassan-mehmood413_stanfordcip2025-sectionleader-teachingcode-activity-7316630528353275904-CvE3?utm_source=share&utm_medium=member_desktop&rcm=ACoAAD0autYBDWMLUgrU35ZTKZlWjbKtYVD0RLw)** Selected as Section Leader at Stanford Code In Place 2025.
-- **[LabLab.ai](https://lablab.ai/u/@hassan_mehmood517)**: Won 7x Intl Hackathons on Diff Organizations, Delivered 40+ Hackathons & Still Counting.
-- **[Leetcode](https://leetcode.com/u/Hassan_Leigons/)** Solved 550+ Data Structures & Algorithms problems on Leetcode.
-- **[iCodeGuru](https://github.com/HassanMehmood413/My_All_Lectures-ICodeGuru-)**: Offers volunteer teaching in Python and DSA, emphasizing LeetCode.
-- If you want to see how I provide training to my students @**[ICodeGuru](https://icode.guru/)**.
-- **See My Training** → **[**👀**](https://github.com/HassanMehmood413/My_All_Lectures-ICodeGuru-)**.
-- **[Meta Hacker Cup](https://github.com/HassanMehmood413/Meta_Hacker_Cup-2024-)**:  Advanced from Practice Round to Round 1 & still proud as my first competition
-- **[MITIT Coding Competition](https://github.com/HassanMehmood413/M-IT-2-Coding-Competition-2024/)**: Ranked 198th/1000 in MITIT Competition 2024. 
-- **[Advent Of Code](https://github.com/HassanMehmood413/Advent-Of-Code-2024-Competition)**: Successfully Solved All the problems from **Day 0 - 25** at AOC 2024.
-- **[UC Berkeley Coding Competition](https://github.com/HassanMehmood413/UC_Berkeley_Coding_Competition_2024)**: Ranked Under 200 participants in Beginner/Advanced Category.
-- **[Typing Speed](https://www.linkedin.com/posts/hassan-mehmood-01a3a9247_%F0%9D%90%93%F0%9D%90%B2%F0%9D%90%A9%F0%9D%90%A2%F0%9D%90%A7%F0%9D%90%A0-%F0%9D%90%92%F0%9D%90%A9%F0%9D%90%9E%F0%9D%90%9E%F0%9D%90%9D-%F0%9D%90%94%F0%9D%90%A9%F0%9D%90%9D%F0%9D%90%9A%F0%9D%90%AD%F0%9D%90%9E-assalam-u-allikum-activity-7246426571517943808-R69q?utm_source=share&utm_medium=member_desktop)** More than 88WPM (Words Per Minute).
+**Backend Developer Intern, NativelyAI** · San Francisco Bay Area, USA (remote) · Sep – Nov 2025
+- Built the backend for an AI agent that turns a prompt into a working app, including APIs, data models and OAuth/OIDC sign-in.
 
---- 
+### Research
 
-<!-- 🌐 Two-column layout: Tech-Stack (left) | Highlights (right) -->
-<table width="100%" align="center">
+**Interests:** machine learning · deep learning · multi-agent systems · AI safety · resource-efficient ML systems
+
+- **Preprint:** [Cross-dataset Prediction of Hyperparameter Performance: A Leave-One-Dataset-Out Study on OpenML-CC18](https://doi.org/10.2139/ssrn.7358802) · SSRN, 2026
+- **Agents at work:** [Threadly](https://threadly-latest.vercel.app/), studying how agents hold up in real team workflows (ongoing)
+- **Failure prediction:** [SpotConnect](https://github.com/HassanMehmood413/Spot-Connect), hyperdimensional computing and time-series analysis to predict network equipment failures
+- **Medical imaging:** [Malama AI](https://github.com/HassanMehmood413/MalamaAI) (fine-tuned DINOv2 for skin conditions) · [Congify AI](https://github.com/HassanMehmood413/Congify-AI) (Alzheimer's risk from brain MRI)
+- **Profiles:** [Google Scholar](https://scholar.google.com/citations?user=WY2TfwoAAAAJ&hl=en) · [ORCID](https://orcid.org/0009-0005-9989-7077) · [Kaggle](https://www.kaggle.com/hassanmehmood413)
+
+## Hackathon wins
+
+**Won 8 hackathons out of 56+**, online and in person, including at Stanford.
+
+<!-- Fill in every [add …] below, then delete this comment. -->
+
+| # | Hackathon | Project | Result |
+|---|---|---|---|
+| 1 | Beaconhouse University Hackathon | Maand, a mental health care platform | Winner · PKR 100,000 |
+| 2 | World's Largest Hackathon | SmartGuard & Voting Contract | Winner |
+| 3 | Women's Health Hackathon (first edition) | [add project] | Winner |
+| 4 | [add hackathon] | [TechFlow AI](https://devpost.com/software/tech-flow-ai), voice shopping inside WhatsApp | Winner |
+| 5 | [add hackathon] | Aurora AI | Winner |
+| 6 | Arbisoft | [add project] | Winner |
+| 7 | [add hackathon] | [add project] | Winner |
+| 8 | [add hackathon] | [add project] | Winner |
+
+<table>
   <tr>
-    <!-- ░░░ LEFT COLUMN ░░░ -->
-    <td valign="top" width="55%">
-      <!-- 🔹 YOUR ORIGINAL TECH-STACK BLOCK — unchanged -->
-      <div align="center">
-        <!-- ============  TECH STACK GRID  ============ -->
-        <table width="100%">
-          <!--- ░░░ ROW 1 ░░░ --->
-          <tr>
-            <!-- Front-End -->
-            <td align="center" valign="top">
-              <strong>⚡ Front&nbsp;End</strong><br/>
-              <table>
-                <tr>
-                  <td><img width="40" src="https://skillicons.dev/icons?i=html" /></td>
-                  <td><img width="40" src="https://skillicons.dev/icons?i=css" /></td>
-                  <td><img width="40" src="https://skillicons.dev/icons?i=js" /></td>
-                </tr>
-                <tr>
-                  <td><img width="40" src="https://skillicons.dev/icons?i=ts" /></td>
-                  <td><img width="40" src="https://skillicons.dev/icons?i=react" /></td>
-                  <td><img width="40" src="https://skillicons.dev/icons?i=nextjs" /></td>
-                </tr>
-              </table>
-            </td>
-            <!-- Agentic / Data-Sci -->
-            <td align="center" valign="top">
-              <strong>🤖 Agentic&nbsp;/&nbsp;Data</strong><br/>
-              <table>
-                <tr>
-                  <td><img width="40" src="https://skillicons.dev/icons?i=python" /></td>
-                  <td><img width="40" src="https://skillicons.dev/icons?i=pytorch" /></td>
-                  <td><img width="40" src="https://skillicons.dev/icons?i=tensorflow" /></td>
-                </tr>
-                <tr>
-                  <td><img width="40" src="https://skillicons.dev/icons?i=sklearn" /></td>
-                  <td><img width="40" src="https://skillicons.dev/icons?i=pandas" /></td>
-                  <td><img width="40" src="https://skillicons.dev/icons?i=jupyter" /></td>
-                </tr>
-              </table>
-            </td>
-          </tr>
-          <!-- ░░░ ROW 2 ░░░ -->
-          <tr>
-            <!-- Back-End -->
-            <td align="center" valign="top">
-              <strong>🛠️ Back&nbsp;End</strong><br/>
-              <table>
-                <tr>
-                  <td><img width="40" src="https://skillicons.dev/icons?i=nodejs" /></td>
-                  <td><img width="40" src="https://skillicons.dev/icons?i=express" /></td>
-                  <td><img width="40" src="https://skillicons.dev/icons?i=fastapi" /></td>
-                </tr>
-                <tr>
-                  <td><img width="40" src="https://skillicons.dev/icons?i=django" /></td>
-                  <td><img width="40" src="https://skillicons.dev/icons?i=postgres" /></td>
-                  <td><img width="40" src="https://skillicons.dev/icons?i=mongodb" /></td>
-                </tr>
-              </table>
-            </td>
-            <!-- Cloud / DevOps -->
-            <td align="center" valign="top">
-              <strong>☁️ Cloud&nbsp;&amp;&nbsp;DevOps</strong><br/>
-              <table>
-                <tr>
-                  <td><img width="40" src="https://skillicons.dev/icons?i=cloudflare" /></td>
-                  <td><img width="40" src="https://skillicons.dev/icons?i=nginx" /></td>
-                  <td><img width="40" src="https://skillicons.dev/icons?i=docker" /></td>
-                </tr>
-                <tr>
-                  <td><img width="40" src="https://skillicons.dev/icons?i=kubernetes" /></td>
-                  <td><img width="40" src="https://skillicons.dev/icons?i=git" /></td>
-                  <td><img width="40" src="https://skillicons.dev/icons?i=rabbitmq" /></td>
-                </tr>
-              </table>
-            </td>
-          </tr>
-          <!-- ░░░ ROW 3 ░░░ -->
-          <tr>
-            <!-- Databases -->
-            <td colspan="2" align="center" valign="top">
-              <strong>🗄️ Databases</strong><br/>
-              <table>
-                <tr>
-                  <td><img width="40" src="https://skillicons.dev/icons?i=postgres" /></td>
-                  <td><img width="40" src="https://skillicons.dev/icons?i=mongodb" /></td>
-                  <td><img width="40" src="https://skillicons.dev/icons?i=mysql" /></td>
-                </tr>
-                <tr>
-                  <td><img width="40" src="https://skillicons.dev/icons?i=redis" /></td>
-                  <td><img width="40" src="https://skillicons.dev/icons?i=supabase" /></td>
-                  <td><img width="40" src="https://skillicons.dev/icons?i=firebase" /></td>
-                </tr>
-              </table>
-            </td>
-          </tr>
-        </table>
-        <!-- ============ /TECH STACK GRID ============ -->
-      </div>
-    </td>
-    <!-- ░░░ RIGHT COLUMN ░░░ -->
-<!-- ░░░ RIGHT COLUMN ░░░ -->
-<td valign="top" width="45%">
-  <div>
-    <h3><u>👀 Glances</u></h3>
-    <ul>
-      <li>Software Engineer</li>
-      <li>Ship AI-first apps: multi-agent flows, RAG, Integrations</li>
-      <li>Design the workflow first, build later</li>
-    </ul>
-    <h3><u>🎓 Tech Trainer & Mentor</u></h3>
-    <ul>
-      <li>Section Leader, Stanford Code in Place ’25</li>
-      <li>Volunteer mentor @ iCodeGuru with clear roadmaps</li>
-      <li>Feedback that’s actionable, kind, and specific</li>
-    </ul>
-    <h3><u>📌Work With Me</u></h3>
-    <ul>
-      <li>Connect on <a href="https://www.linkedin.com/in/hassan-mehmood-01a3a9247/">LinkedIn</a>.</li>
-      <li>Email me at ihassan463m@gmail.com.</li>
-      <li>Book a mentorship call on TOP</li>
-    </ul>
-  </div>
-</td>
-
+    <td width="50%" align="center"><img src="./assets/hack-stanford.webp" width="100%" alt="Agentic Startup RAG-a-thon poster and venue at Stanford"><br><sub>In-person hackathon at Stanford</sub></td>
+    <td width="50%" align="center"><img src="./assets/hack-beaconhouse-pitch.webp" width="100%" alt="Pitching Maand, a mental health care platform"><br><sub>Pitching Maand at Beaconhouse University</sub></td>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><img src="./assets/hack-beaconhouse-team.webp" width="100%" alt="Hassan and his team at Beaconhouse University"><br><sub>Our winning team at Beaconhouse</sub></td>
+    <td width="50%" align="center"><img src="./assets/hack-fast.webp" width="100%" alt="Participants at the FAST University hackathon"><br><sub>FAST University hackathon</sub></td>
   </tr>
 </table>
 
-<h2 align="center">🚀 Projects I've Built (& Still Building)</h2>
+**Competitions:** 1st place, Harvard CS50x Puzzle Day 2025 (team lead) · MITIT 2024: 198th of 1,000 · Advent of Code 2024: all 25 days · Meta Hacker Cup 2024 and 2025 · UC Berkeley CALICO 2024 · 550+ problems on [LeetCode](https://leetcode.com/u/Hassan_Leigons/)
 
-<p align="center">35+ projects shipped across AI agents, full-stack apps & developer tools, and not stopping anytime soon.</p>
+## Projects
 
-| # | Project | What it does |
-|---|---------|-------------|
-| ∞ | STILL BUILDING | With the same passion and thrust |
-| 20 | **Threadly AI** | Solo-bootstrapped PM platform where AI runs your standups, priorities, and sprint planning for you. |
-| 19 | **TechFlow AI** | Voice-driven WhatsApp storefront, browse, compare, and buy products without ever opening a browser. |
-| 18 | **Argus-Agent** | Hooks into Loki + Prometheus, watches your infra, and yells at your team on Slack before things break. |
-| 17 | **VibeArchitect CLI** | One terminal to spin up apps, chatbots, and multi-agent pipelines, text or voice, your call. |
-| 16 | **AgentForce** | Agents that argue, cross-examine, and research together like a live TV panel debate. |
-| 15 | **TinyStudio** | Describe an app in plain English, get a full-stack codebase back, Lovable-style, built from scratch. |
-| 14 | **AutoShip** | Scrapes Amazon listings, reformats them, and publishes to eBay on autopilot, zero manual work. |
-| 13 | **LegalBuddy** | Drop a 200 page contract, get back the 12 clauses that actually matter, with plain-English summaries. |
-| 12 | **Global Buyer Scout** | Finds your next B2B leads by scraping markets, scoring intent, and building outreach-ready profiles. |
-| 11 | **Clinic Que** | Text `JOIN` to a number, get ticket `Q7` back, SMS-based virtual queue for free pop-up clinics. |
-| 10 | **Qubic Smart Guide** | Feeds C++ smart contracts through static analysis, security audit, test planning, and auto-documentation. |
-| 9 | **Examinator** | WhatsApp bot that drills you on real past exam questions, filter by topic, year, or random shuffle. |
-| 8 | **Email Trigger Agent** | LangGraph pipeline that reads your inbox, classifies intent, drafts replies, and pings you on WhatsApp. |
-| 7 | **Cyclova** | Pregnancy tracking + menstrual health in one app, built for women in communities with zero clinic access. |
-| 6 | **Spot Connect** | Predicts network failures before they happen using hyperdimensional computing + time-series analysis. |
-| 5 | **Congify AI** | Upload a brain MRI, get an Alzheimer's risk assessment in minutes, skip the hospital queue entirely. |
-| 4 | **Malama AI** | Point your camera at a skin condition, LLaMA 3.3 70B + fine-tuned DINOv2 tells you what it sees. |
-| 3 | **Feelbetter Buddy** | Reads the emotional tone in your text, emails, or voice, then responds like a therapist who actually listens. |
-| 2 | **Stem Exploratorium** | Learning STEM platform for children with real lab's experiment tool|
+<!-- Buttons that point to ADD_REPO_LINK are waiting for you: replace ADD_REPO_LINK with the repo URL, or delete the button. -->
 
----
+- **Threadly**: a workspace that tracks your time, manages tasks across tools and plans your team's week<br>
+  <a href="https://threadly-latest.vercel.app/"><img src="https://img.shields.io/badge/Live-15803D?style=flat&logo=vercel&logoColor=white" alt="Live"></a> <a href="ADD_REPO_LINK"><img src="https://img.shields.io/badge/Code-24292F?style=flat&logo=github&logoColor=white" alt="Code"></a>
+- **TAMS**: confidential, details on request<br>
+  <img src="https://img.shields.io/badge/Confidential-78716C?style=flat" alt="Confidential">
+- **TinyStudio**: turns a plain-English prompt into a full-stack app<br>
+  <a href="ADD_REPO_LINK"><img src="https://img.shields.io/badge/Code-24292F?style=flat&logo=github&logoColor=white" alt="Code"></a>
+- **AgentForce**: agents that research a topic and debate it like a panel<br>
+  <a href="https://github.com/HassanMehmood413/AgentForce"><img src="https://img.shields.io/badge/Code-24292F?style=flat&logo=github&logoColor=white" alt="Code"></a>
+- **Argus-Agent**: watches Loki and Prometheus and warns the team on Slack before things break<br>
+  <a href="ADD_REPO_LINK"><img src="https://img.shields.io/badge/Code-24292F?style=flat&logo=github&logoColor=white" alt="Code"></a>
+- **VibeArchitect CLI**: one terminal to spin up apps, chatbots and multi-agent pipelines, by text or voice<br>
+  <a href="https://github.com/HassanMehmood413/VibeArchitect-CLI"><img src="https://img.shields.io/badge/Code-24292F?style=flat&logo=github&logoColor=white" alt="Code"></a>
+- **Qubic SmartGuard**: security audits, docs and test plans for C++ smart contracts<br>
+  <a href="https://github.com/HassanMehmood413/Qubic_Smart_Guide"><img src="https://img.shields.io/badge/Code-24292F?style=flat&logo=github&logoColor=white" alt="Code"></a>
+- **SpotConnect**: predicts network equipment failures with hyperdimensional computing<br>
+  <a href="https://spotconnect-two.vercel.app/"><img src="https://img.shields.io/badge/Live-15803D?style=flat&logo=vercel&logoColor=white" alt="Live"></a> <a href="https://github.com/HassanMehmood413/Spot-Connect"><img src="https://img.shields.io/badge/Code-24292F?style=flat&logo=github&logoColor=white" alt="Code"></a>
+- **TechFlow AI**: voice shopping inside WhatsApp<br>
+  <a href="https://devpost.com/software/tech-flow-ai"><img src="https://img.shields.io/badge/Devpost-003E54?style=flat&logo=devpost&logoColor=white" alt="Devpost"></a> <a href="ADD_REPO_LINK"><img src="https://img.shields.io/badge/Code-24292F?style=flat&logo=github&logoColor=white" alt="Code"></a>
+- **Examinator**: a WhatsApp tutor that drills students on real past exam papers<br>
+  <a href="https://github.com/HassanMehmood413/Examinator"><img src="https://img.shields.io/badge/Code-24292F?style=flat&logo=github&logoColor=white" alt="Code"></a>
 
-<!-- ──────────────────────────────────────────────────────────── -->
-<!--                     🤝 CONNECT WITH ME                       -->
-<!-- ──────────────────────────────────────────────────────────── -->
-<h2 align="center">🤝 Connect&nbsp;with&nbsp;Me</h2>
+<details>
+<summary>More projects</summary>
+<br>
 
-<p align="center">
+- **AutoShip**: lists Amazon products on eBay in one click · [Live](https://auto-ship-frontend.vercel.app/) · [Code](https://github.com/HassanMehmood413/AutoShip)
+- **Malama AI**: skin-condition assessment from a photo · [Code](https://github.com/HassanMehmood413/MalamaAI)
+- **Congify AI**: Alzheimer's risk assessment from a brain MRI · [Code](https://github.com/HassanMehmood413/Congify-AI)
+- **Cyclova**: pregnancy and menstrual health tracking · [Code](https://github.com/HassanMehmood413/Cyclova)
+- **Clinic Que**: SMS queue for free pop-up clinics · [Code](https://github.com/HassanMehmood413/Clinic-Que)
+- **Feelbetter Buddy**: reads the emotional tone of text and voice · [Code](https://github.com/HassanMehmood413/Feelbetter-Buddy)
 
-  <!-- Portfolio / Blog -->
-  <a href="https://hassanmehmood1.com" target="_blank">
-    <img alt="Website"
-         src="https://img.shields.io/badge/My&nbsp;Website-1F6FEB?style=for-the-badge&logo=googlechrome&logoColor=white&colorA=1F6FEB&colorB=0C43C4">
-  </a>
+</details>
 
-  <!-- LinkedIn (brand blue) -->
-  <a href="https://www.linkedin.com/in/hassan-mehmood-01a3a9247/" target="_blank">
-    <img alt="LinkedIn"
-         src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&colorA=0077B5&colorB=004182">
-  </a>
+<sub>35+ projects in total. More on my [portfolio](https://www.hassan-mehmood.com).</sub>
 
-  <!-- Gmail (Google red) -->
-  <a href="mailto:ihassan463m@gmail.com" target="_blank">
-    <img alt="Email"
-         src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white&colorA=D14836&colorB=A52714">
-  </a>
+## Teaching, hosting and training
 
-  <!-- LeetCode (orange) -->
-  <a href="https://leetcode.com/u/Hassan_Leigons/" target="_blank">
-    <img alt="LeetCode"
-         src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black&colorA=FFA116&colorB=FF8C00">
-  </a>
+1,000+ students mentored worldwide in programming, DSA and machine learning.
 
-  <!-- LabLab.ai (deep blue) -->
-  <a href="https://lablab.ai/u/@hassan_mehmood517" target="_blank">
-    <img alt="LabLab.ai"
-         src="https://img.shields.io/badge/LabLab.ai-3B5998?style=for-the-badge&logo=rocket-launch&logoColor=white&colorA=3B5998&colorB=1A2E6C">
-  </a>
+**Section Leader, Stanford Code in Place** · San Francisco Bay Area, USA (remote) · Apr 2025 – present
+- Teach a section of about 15 international students Python, Karel the Robot, console and graphics programming.
+- Students from the USA, Canada, the UK, Germany, Brazil, Russia, India and Bangladesh.
 
+**DSA Instructor, iCodeGuru** · United States (remote) · Volunteer · Jun 2024 – present
+- Teach data structures and algorithms with LeetCode practice to underprivileged students, free of charge, and prepare them for technical interviews. 500+ students taught.
+- [Lecture notes on GitHub](https://github.com/HassanMehmood413/My_All_Lectures-ICodeGuru-) · [recorded lectures](https://www.facebook.com/share/v/J9wMU2nbnrFEWgMF/)
 
+**Instructor and Webinar Host, Pak Angels** · Remote · 2024 – present
+- Host workshops and webinars on fine-tuning models, building generative AI apps with Hugging Face and winning hackathons. 200+ attendees.
+- [Hugging Face, Part 1](https://youtu.be/4gPhVVLUyEM) · [Part 2](https://www.youtube.com/live/BGYUFq5274g) · [Agentic AI workshop](https://www.youtube.com/live/kHUx3yBPe6I) · [Getting started with hackathons](https://www.facebook.com/watch/?v=1235743434971472)
+
+**Mentor, [Topmate](https://topmate.io/hassan_mehmood1)** · Global (remote) · Top 5% · People's Choice
+- 21+ one-to-one sessions on software engineering, hackathons, AI development and careers.
+
+**IELTS Instructor** · Remote
+- [IELTS preparation lectures](https://docs.google.com/spreadsheets/d/1yBLoG2HLaSK4049EbX3NKPrGURE1-tEoZ5X8R9HyLcg/edit?gid=1295405553#gid=1295405553)
+
+## Tech stack
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,ts,js,java,cpp,react,nextjs,tailwind,nodejs,express,fastapi,flask&perline=12" alt="Python, TypeScript, JavaScript, Java, C++, React, Next.js, Tailwind CSS, Node.js, Express, FastAPI, Flask"><br>
+  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,graphql,postgres,mongodb,redis,docker,kubernetes,aws,linux,git&perline=12" alt="PyTorch, TensorFlow, scikit-learn, GraphQL, PostgreSQL, MongoDB, Redis, Docker, Kubernetes, AWS, Linux, Git">
 </p>
 
-  
+**Agentic AI:** LangGraph · LangChain · CrewAI · OpenAI API · Google AI SDK · Hugging Face · RAG<br>
+**Also:** Celery · Helm · Framer Motion · CI/CD
 
-  <h2><i>⚙️ GitHub Analytics</i></h2>
+## Get in touch
 
-<p align="center">
-<a href="https://github.com/HassanMehmood413">
-  <img height="180em" src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api?username=HassanMehmood413&show_icons=true&theme=nightowl&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=HassanMehmood413&layout=compact&langs_count=8&theme=nightowl"/>
+I'm happy to hear from you about:
 
+- **Research collaborations** in ML, deep learning and multi-agent systems
+- **PhD and research opportunities** for Fall 2027 and Fall 2028
+- **Training sessions and workshops** on Python, DSA, agentic AI and hackathons
+- **Guest talks**, mentoring, hackathon teams and engineering projects
 
- 
-</a>
-
-<img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=HassanMehmood413&show_icons=true&locale=en&layout=demo&theme=nightowl&hide_border=true" />
-
-  
+<p>
+  <a href="mailto:ihassan463m@gmail.com"><img src="https://img.shields.io/badge/Email_me-D14836?style=flat&logo=gmail&logoColor=white" alt="Email me"></a>
+  <a href="https://www.linkedin.com/in/hassan-mehmood-01a3a9247/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://topmate.io/hassan_mehmood1"><img src="https://img.shields.io/badge/Book_a_session-E44332?style=flat" alt="Book a session on Topmate"></a>
+  <a href="https://www.hassan-mehmood.com"><img src="https://img.shields.io/badge/Portfolio-292524?style=flat&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
 </p>
-
-</p>
-
-
-
-
-<h2 align="center">👨‍🏫 Teaching & Mentorship</h2>
-
-<div align="center">
-
-| Platform | Role | Impact |
-|:--------:|:----:|:------:|
-| **Stanford Code in Place** | Section Leader | 15+ students/section from 10+ different cities |
-| **iCodeGuru** | DSA Instructor (Volunteer) | 500+ students taught |
-| **Pak Angels** | ML/AI Workshop Lead | 200+ attendees |
-| **Topmate** | Career Mentor (Top 5%) | 21+ sessions completed |
-
-</div>
-
-<br/>
-
-<div align="center">
-
-| Resource | Link |
-|:--------:|:----:|
-| 📖 DSA Lectures | [GitHub Repository](https://github.com/HassanMehmood413/My_All_Lectures-ICodeGuru-) |
-| 🎥 Hugging Face Workshop - Part 1 | [YouTube](https://www.youtube.com/live/BGYUFq5274g) |
-| 🎥 Hugging Face Workshop - Part 2 | [YouTube](https://youtu.be/4gPhVVLUyEM) |
-| 🎥 How to Win Hackathons | [Facebook](https://www.facebook.com/watch/?v=1235743434971472) |
-
-</div>
-
-<br/>
-
-## COMPLETED INTERNATIONAL HACKATHONS🥇:
-
-<table align="center">
-  <tr>
-    <td align="center">
-      <a href="https://github.com/HassanMehmood413/Orbit-Rangers">
-        <img src="https://i.ibb.co/hmMfv5L/Hack-This-Fall-36-Hours-Virtual-2024.png" width="390" height="205">
-      </a>
-    </td>
-    <td align="center">
-      <a href="https://github.com/row-huh/MalamaAI">
-        <img src="https://i.ibb.co/JvBXmvP/Screenshot-2024-12-12-104630.png" width="390" height="205">
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td align="center">
-      <a href="https://github.com/HassanMehmood413/AI_Emotions_Analysis">
-        <img src="https://i.ibb.co/F00H0km/Screenshot-2024-10-21-235934.png" width="390" height="205">
-      </a>
-    </td>
-    <td align="center">
-      <a href="https://lablab.ai/event/ibm-watsonx-challenge/blue-mind-hackers/techease" target="_blank">
-        <img src="https://storage.googleapis.com/lablab-static-eu/images/events/clyyg9s36000f357erj4ytsnm/clyyg9s36000f357erj4ytsnm_imageLink_143zw03r1.jpg" width="390" height="205">
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td align="center">
-      <a href="https://github.com/umarwar/TechEase">
-        <img src="https://i.ibb.co/5WJ62Rp/Screenshot-2024-09-11-110157.png" width="390" height="205">
-      </a>
-    </td>
-    <td align="center">
-      <a href="https://github.com/danishmustafa86/AI-AGENT">
-        <img src="https://i.ibb.co/Xb7btv7/Screenshot-2024-09-16-072758.png" width="390" height="205">
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td align="center">
-      <a href="https://github.com/HassanMehmood413/AI-Audio-Assistant">
-        <img src="https://i.ibb.co/4d8GCBv/Screenshot-2024-10-12-085615.png" width="390" height="205">
-      </a>
-    </td>
-    <td align="center">
-      <a href="https://github.com/HassanMehmood413/AI-blogs">
-        <img src="https://i.ibb.co/HKsdSvt/Screenshot-2024-10-22-000235.png" width="390" height="205">
-      </a>
-    </td>
-  </tr>
-</table>
-
-
-
-
-<hr/>
-<p align="center">
-  <em>"You can't connect the dots looking forward; you can only connect them looking backwards. So you have to trust that the dots will somehow connect in your future."</em>
-  <br/>
-  <strong>— Steve Jobs</strong>
-</p>
-
-<p align="center">
-  <em>"Waiting For Your Time, While Working On Yourself, You must have to leave things you love, you thought to stayed in your life forever , for yourself, It hurts, But You can keep yourself calm by this though, that you are not like others, You have a PURPOSE!!"</em>
-  <br/>
-  <strong>— HM</strong>
-</p>
-<hr/>
-
-
-
-
-
-
-
-
-
-
-
-
