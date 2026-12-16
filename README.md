@@ -77,7 +77,6 @@ I'm looking for **funded PhD positions for Fall 2027 and Fall 2028**, and I'm op
 
 **Competitions:** 1st place, Harvard CS50x Puzzle Day 2025 (team lead) · MITIT 2024: 198th of 1,000 · Advent of Code 2024: all 25 days · Meta Hacker Cup 2024 and 2025 · UC Berkeley CALICO 2024 · 550+ problems on [LeetCode](https://leetcode.com/u/Hassan_Leigons/)
 
---- 
 
 ### <ins>**Research & Engineering Projects**</ins>
 
@@ -109,7 +108,6 @@ I'm looking for **funded PhD positions for Fall 2027 and Fall 2028**, and I'm op
 
 <sub>35+ projects in total. More on my [portfolio](https://www.hassan-mehmood.com).</sub>
 
----
 
 ## <ins>**Teaching, hosting and training**</ins>
 
