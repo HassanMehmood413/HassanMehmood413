@@ -25,16 +25,16 @@ I'm looking for **funded PhD positions for Fall 2027 and Fall 2028**, and I'm op
 
 ### <ins>**Work Experience**</ins>
 
-**Founder, [Threadly](https://threadly-latest.vercel.app/)** · Remote · Current
+**Founder, [Threadly](https://threadly-latest.vercel.app/)** - Remote · Current
 - Building a workspace that tracks time and plans a team's week automatically, giving people back hours of manual updates.
 
-**Software Engineer, DesignPlayy** · United Kingdom (remote) · Full-time · May 2025 – present
+**Software Engineer, DesignPlayy** - United Kingdom (remote) · Full-time · May 2025 – present
 - Shipped RAG apps and tool-using LLM agents on FastAPI/Flask, so users get answers straight from their documents instead of searching by hand.
 
-**AI Software Engineer, DevSphere Limited** · Remote · Part-time · Jun – Sep 2025
+**AI Software Engineer, DevSphere Limited** - Remote · Part-time · Jun – Sep 2025
 - Built browser extensions and agentic workflows that automated repetitive work for clients and early-stage startups.
 
-**Backend Developer Intern, NativelyAI** · San Francisco Bay Area, USA (remote) · Sep – Nov 2025
+**Backend Developer Intern, NativelyAI** - San Francisco Bay Area, USA (remote) · Sep – Nov 2025
 - Built the backend for an AI agent that turns a prompt into a working app, including APIs, data models and OAuth/OIDC sign-in.
 
 ### <ins>**Research**</ins>
