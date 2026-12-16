@@ -17,13 +17,13 @@ Hi, I'm Hassan, a software engineer and researcher from Lahore, Pakistan. I buil
 I'm looking for **funded PhD positions for Fall 2027 and Fall 2028**, and I'm open to research collaborations. I'm also building **[Threadly](https://threadly-latest.vercel.app/)** and teaching Python as a Section Leader for **Stanford's Code in Place**.
 
 <p align="center">
-  <img src="./assets/times-square.webp" width="88%" alt="Hassan Mehmood on a Times Square billboard: Software Engineer, Hack Winner, Mentor on Global Scale, Startups Builder">
+  <img src="./assets/times-square.png" width="88%" alt="Hassan Mehmood on a Times Square billboard: Software Engineer, Hack Winner, Mentor on Global Scale, Startups Builder">
 </p>
 <p align="center"><sub>Featured on a Times Square billboard in New York.</sub></p>
 
-## What I do
+## **What I do**
 
-### Work experience
+### <ins>**Work Experience**</ins>
 
 **Founder, [Threadly](https://threadly-latest.vercel.app/)** · Remote · Current
 - Building a workspace that tracks time and plans a team's week automatically, giving people back hours of manual updates.
@@ -37,7 +37,7 @@ I'm looking for **funded PhD positions for Fall 2027 and Fall 2028**, and I'm op
 **Backend Developer Intern, NativelyAI** · San Francisco Bay Area, USA (remote) · Sep – Nov 2025
 - Built the backend for an AI agent that turns a prompt into a working app, including APIs, data models and OAuth/OIDC sign-in.
 
-### Research
+### <ins>**Research**</ins>
 
 **Interests:** machine learning · deep learning · multi-agent systems · AI safety · resource-efficient ML systems
 
@@ -47,22 +47,22 @@ I'm looking for **funded PhD positions for Fall 2027 and Fall 2028**, and I'm op
 - **Medical imaging:** [Malama AI](https://github.com/HassanMehmood413/MalamaAI) (fine-tuned DINOv2 for skin conditions) · [Congify AI](https://github.com/HassanMehmood413/Congify-AI) (Alzheimer's risk from brain MRI)
 - **Profiles:** [Google Scholar](https://scholar.google.com/citations?user=WY2TfwoAAAAJ&hl=en) · [ORCID](https://orcid.org/0009-0005-9989-7077) · [Kaggle](https://www.kaggle.com/hassanmehmood413)
 
-## Hackathon wins
+---
 
-**Won 8 hackathons out of 56+**, online and in person, including at Stanford.
+### <ins>**Hackathon Wins**</ins>
 
-<!-- Fill in every [add …] below, then delete this comment. -->
+**8 awards and placements across 56+ hackathons and competitions**, online and in person, including participation at Stanford University.
 
 | # | Hackathon | Project | Result |
 |---|---|---|---|
-| 1 | Beaconhouse University Hackathon | Maand, a mental health care platform | Winner · PKR 100,000 |
-| 2 | World's Largest Hackathon | SmartGuard & Voting Contract | Winner |
-| 3 | Women's Health Hackathon (first edition) | [add project] | Winner |
-| 4 | [add hackathon] | [TechFlow AI](https://devpost.com/software/tech-flow-ai), voice shopping inside WhatsApp | Winner |
-| 5 | [add hackathon] | Aurora AI | Winner |
-| 6 | Arbisoft | [add project] | Winner |
-| 7 | [add hackathon] | [add project] | Winner |
-| 8 | [add hackathon] | [add project] | Winner |
+| 1 | AI Seekho Day – Beaconhouse National University | [Auto Drop](https://www.linkedin.com/posts/muhammad-faizan-asim_aiseekhoday-ai-innovation-activity-7365037039555170305-bcmw) | 1st Place · PKR 100,000 |
+| 2 | RAISE YOUR HACK – Qubic Track | [SmartGuard & Voting Contract](https://github.com/HassanMehmood413/Qubic_Smart_Guide), AI-powered smart contract auditing and voting | 2nd Place |
+| 3 | Women's Health Hackathon (First Edition) | [PeriodCare](https://github.com/muhammadibrahim313/PeriodCare), a menstrual health and wellness platform | 2nd Place |
+| 4 | AsterHacks 2025 | [TechFlow AI](https://devpost.com/software/tech-flow-ai), voice shopping inside WhatsApp | Asters Achievement Award |
+| 5 | Co-Creating with GPT-5 – lablab.ai | [Aurora AI](https://github.com/muhammadibrahim313/aurora-ai), AI-powered B2B lead generation | Most-Liked Post Award |
+| 6 | Generative AI Hackathon – ASPIRE Pakistan | [ArticleSift](https://github.com/HassanMehmood413/GenAi_Hackathon-back-), multilingual news analysis, Q&A and audio narration | 8th Place |
+| 7 | BYTE CAMP Illusion Cup – Lahore Garrison University | [MediBuddy](https://www.linkedin.com/feed/update/urn:li:activity:7334767493166645248/), a digital healthcare platform | Winner |
+| 8 | AI Innovation Challenge 2024 | [TechFlow AI](https://devpost.com/software/tech-flow-ai), AI-powered conversational commerce | Winner |
 
 <table>
   <tr>
@@ -77,30 +77,22 @@ I'm looking for **funded PhD positions for Fall 2027 and Fall 2028**, and I'm op
 
 **Competitions:** 1st place, Harvard CS50x Puzzle Day 2025 (team lead) · MITIT 2024: 198th of 1,000 · Advent of Code 2024: all 25 days · Meta Hacker Cup 2024 and 2025 · UC Berkeley CALICO 2024 · 550+ problems on [LeetCode](https://leetcode.com/u/Hassan_Leigons/)
 
-## Projects
+--- 
 
-<!-- Buttons that point to ADD_REPO_LINK are waiting for you: replace ADD_REPO_LINK with the repo URL, or delete the button. -->
+### <ins>**Research & Engineering Projects**</ins>
 
-- **Threadly**: a workspace that tracks your time, manages tasks across tools and plans your team's week<br>
-  <a href="https://threadly-latest.vercel.app/"><img src="https://img.shields.io/badge/Live-15803D?style=flat&logo=vercel&logoColor=white" alt="Live"></a> <a href="ADD_REPO_LINK"><img src="https://img.shields.io/badge/Code-24292F?style=flat&logo=github&logoColor=white" alt="Code"></a>
-- **TAMS**: confidential, details on request<br>
-  <img src="https://img.shields.io/badge/Confidential-78716C?style=flat" alt="Confidential">
-- **TinyStudio**: turns a plain-English prompt into a full-stack app<br>
-  <a href="ADD_REPO_LINK"><img src="https://img.shields.io/badge/Code-24292F?style=flat&logo=github&logoColor=white" alt="Code"></a>
-- **AgentForce**: agents that research a topic and debate it like a panel<br>
-  <a href="https://github.com/HassanMehmood413/AgentForce"><img src="https://img.shields.io/badge/Code-24292F?style=flat&logo=github&logoColor=white" alt="Code"></a>
-- **Argus-Agent**: watches Loki and Prometheus and warns the team on Slack before things break<br>
-  <a href="ADD_REPO_LINK"><img src="https://img.shields.io/badge/Code-24292F?style=flat&logo=github&logoColor=white" alt="Code"></a>
-- **VibeArchitect CLI**: one terminal to spin up apps, chatbots and multi-agent pipelines, by text or voice<br>
-  <a href="https://github.com/HassanMehmood413/VibeArchitect-CLI"><img src="https://img.shields.io/badge/Code-24292F?style=flat&logo=github&logoColor=white" alt="Code"></a>
-- **Qubic SmartGuard**: security audits, docs and test plans for C++ smart contracts<br>
-  <a href="https://github.com/HassanMehmood413/Qubic_Smart_Guide"><img src="https://img.shields.io/badge/Code-24292F?style=flat&logo=github&logoColor=white" alt="Code"></a>
-- **SpotConnect**: predicts network equipment failures with hyperdimensional computing<br>
-  <a href="https://spotconnect-two.vercel.app/"><img src="https://img.shields.io/badge/Live-15803D?style=flat&logo=vercel&logoColor=white" alt="Live"></a> <a href="https://github.com/HassanMehmood413/Spot-Connect"><img src="https://img.shields.io/badge/Code-24292F?style=flat&logo=github&logoColor=white" alt="Code"></a>
-- **TechFlow AI**: voice shopping inside WhatsApp<br>
-  <a href="https://devpost.com/software/tech-flow-ai"><img src="https://img.shields.io/badge/Devpost-003E54?style=flat&logo=devpost&logoColor=white" alt="Devpost"></a> <a href="ADD_REPO_LINK"><img src="https://img.shields.io/badge/Code-24292F?style=flat&logo=github&logoColor=white" alt="Code"></a>
-- **Examinator**: a WhatsApp tutor that drills students on real past exam papers<br>
-  <a href="https://github.com/HassanMehmood413/Examinator"><img src="https://img.shields.io/badge/Code-24292F?style=flat&logo=github&logoColor=white" alt="Code"></a>
+| Project | Description |
+|---|---|
+| [**Threadly AI**](https://threadlyai.co/) | An agentic AI workspace that automates time tracking, task extraction and weekly planning across workplace applications. |
+| **TAMS** | A vehicle assistance system integrating NVIDIA Jetson Orin Nano, thermal and optical cameras, RTK-GPS, IMU, ESP32 and LoRa for real-time vehicle coordination. |
+| **TinyStudio** | Generates full-stack applications from natural language prompts. |
+| [**AgentForce**](https://github.com/HassanMehmood413/AgentForce) | A multi-agent research platform where specialized AI agents investigate, debate and synthesize findings. |
+| [**Argus-Agent**](https://github.com/HassanMehmood413/ARGUS__AGENT) | An AI-powered Kubernetes monitoring system that investigates incidents, identifies root causes and assists with recovery. |
+| [**VibeArchitect CLI**](https://github.com/HassanMehmood413/VibeArchitect-CLI) | A command-line tool for generating applications, chatbots and multi-agent workflows through text and voice. |
+| [**Qubic SmartGuard**](https://github.com/HassanMehmood413/Qubic_Smart_Guide) | Automates security audits, documentation and test planning for C++ smart contracts. |
+| [**SpotConnect**](https://github.com/HassanMehmood413/SPOT-CONNECT) | Predicts network equipment failures using hyperdimensional computing and real-time monitoring. |
+| [**TechFlow AI**](https://devpost.com/software/tech-flow-ai) | Enables multilingual voice-based shopping and order placement through WhatsApp. |
+| [**Examinator**](https://github.com/HassanMehmood413/Examinator) | A WhatsApp-based AI tutor that helps students practice real examination questions by topic and year. |
 
 <details>
 <summary>More projects</summary>
@@ -117,29 +109,31 @@ I'm looking for **funded PhD positions for Fall 2027 and Fall 2028**, and I'm op
 
 <sub>35+ projects in total. More on my [portfolio](https://www.hassan-mehmood.com).</sub>
 
-## Teaching, hosting and training
+---
+
+## <ins>**Teaching, hosting and training**</ins>
 
 1,000+ students mentored worldwide in programming, DSA and machine learning.
 
-**Section Leader, Stanford Code in Place** · San Francisco Bay Area, USA (remote) · Apr 2025 – present
+### **Section Leader, Stanford Code in Place** · San Francisco Bay Area, USA (remote) · Apr 2025 – present
 - Teach a section of about 15 international students Python, Karel the Robot, console and graphics programming.
 - Students from the USA, Canada, the UK, Germany, Brazil, Russia, India and Bangladesh.
 
-**DSA Instructor, iCodeGuru** · United States (remote) · Volunteer · Jun 2024 – present
+### **DSA Instructor, iCodeGuru** · United States (remote) · Volunteer · Jun 2024 – present
 - Teach data structures and algorithms with LeetCode practice to underprivileged students, free of charge, and prepare them for technical interviews. 500+ students taught.
 - [Lecture notes on GitHub](https://github.com/HassanMehmood413/My_All_Lectures-ICodeGuru-) · [recorded lectures](https://www.facebook.com/share/v/J9wMU2nbnrFEWgMF/)
 
-**Instructor and Webinar Host, Pak Angels** · Remote · 2024 – present
+### **Instructor and Webinar Host, Pak Angels** · Remote · 2024 – present
 - Host workshops and webinars on fine-tuning models, building generative AI apps with Hugging Face and winning hackathons. 200+ attendees.
 - [Hugging Face, Part 1](https://youtu.be/4gPhVVLUyEM) · [Part 2](https://www.youtube.com/live/BGYUFq5274g) · [Agentic AI workshop](https://www.youtube.com/live/kHUx3yBPe6I) · [Getting started with hackathons](https://www.facebook.com/watch/?v=1235743434971472)
 
-**Mentor, [Topmate](https://topmate.io/hassan_mehmood1)** · Global (remote) · Top 5% · People's Choice
+### **Mentor, [Topmate](https://topmate.io/hassan_mehmood1)** · Global (remote) · Top 5% · People's Choice
 - 21+ one-to-one sessions on software engineering, hackathons, AI development and careers.
 
-**IELTS Instructor** · Remote
+### **IELTS Instructor** · Remote
 - [IELTS preparation lectures](https://docs.google.com/spreadsheets/d/1yBLoG2HLaSK4049EbX3NKPrGURE1-tEoZ5X8R9HyLcg/edit?gid=1295405553#gid=1295405553)
 
-## Tech stack
+## **<ins>Tech stack**</ins>
 
 <p>
   <img src="https://skillicons.dev/icons?i=python,ts,js,java,cpp,react,nextjs,tailwind,nodejs,express,fastapi,flask&perline=12" alt="Python, TypeScript, JavaScript, Java, C++, React, Next.js, Tailwind CSS, Node.js, Express, FastAPI, Flask"><br>
