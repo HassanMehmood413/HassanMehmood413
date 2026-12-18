@@ -7,6 +7,7 @@
   <a href="https://orcid.org/0009-0005-9989-7077"><img src="https://img.shields.io/badge/ORCID-A6CE39?style=flat&logo=orcid&logoColor=white" alt="ORCID"></a>
   <a href="https://www.kaggle.com/hassanmehmood413"><img src="https://img.shields.io/badge/Kaggle-20BEFF?style=flat&logo=kaggle&logoColor=white" alt="Kaggle"></a>
   <a href="https://www.hassan-mehmood.com"><img src="https://img.shields.io/badge/Portfolio-292524?style=flat&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
+  <a href="https://research.hassan-mehmood.com/"><img src="https://img.shields.io/badge/Research%20Portfolio-14614C?style=flat&logo=bookstack&logoColor=white" alt="Research Portfolio"></a>
   <a href="https://www.linkedin.com/in/hassan-mehmood-01a3a9247/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:ihassan463m@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white" alt="Email"></a>
   <a href="https://leetcode.com/u/Hassan_Leigons/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=flat&logo=leetcode&logoColor=black" alt="LeetCode"></a>
@@ -155,4 +156,5 @@ I'm happy to hear from you about:
   <a href="https://www.linkedin.com/in/hassan-mehmood-01a3a9247/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="https://topmate.io/hassan_mehmood1"><img src="https://img.shields.io/badge/Book_a_session-E44332?style=flat" alt="Book a session on Topmate"></a>
   <a href="https://www.hassan-mehmood.com"><img src="https://img.shields.io/badge/Portfolio-292524?style=flat&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
+  <a href="https://research.hassan-mehmood.com/"><img src="https://img.shields.io/badge/Research%20Portfolio-14614C?style=flat&logo=bookstack&logoColor=white" alt="Research Portfolio"></a>
 </p>
